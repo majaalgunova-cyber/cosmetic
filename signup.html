@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up — The Queen Beauty</title>
+    <meta name="description" content="Регистрация в The Queen Beauty." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Manrope:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body class="auth-body">
+
+    <main class="auth-page">
+
+        <!-- LEFT: FORM -->
+        <div class="auth-left">
+
+            <a href="index.html" class="logo auth-logo" aria-label="The Queen Beauty">
+                <svg class="logo__crown" viewBox="0 0 24 24" width="22" height="14" fill="currentColor"
+                    aria-hidden="true">
+                    <path d="M2 7l4.5 4L12 3l5.5 8L22 7l-2 12H4z" />
+                </svg>
+                <span class="logo__name">the<br>queen</span>
+                <span class="logo__sub">Beauty</span>
+            </a>
+
+            <div class="auth-content">
+                <h1 class="auth-title auth-title--signup">Start your journey</h1>
+
+                <form class="auth-form auth-form--signup" id="signupForm" action="#" method="post" novalidate>
+
+                    <div class="form-field">
+                        <label for="signupName">Name</label>
+                        <div class="form-input-wrap">
+                            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+                                stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                                <circle cx="12" cy="7" r="4" />
+                            </svg>
+                            <input type="text" id="signupName" placeholder="Enter your name" autocomplete="name"
+                                required />
+                        </div>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="signupEmail">Email</label>
+                        <div class="form-input-wrap">
+                            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+                                stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="3" y="5" width="18" height="14" rx="2" />
+                                <polyline points="3 7 12 13 21 7" />
+                            </svg>
+                            <input type="email" id="signupEmail" placeholder="Enter your email" autocomplete="email"
+                                required />
+                        </div>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="signupPassword">Password</label>
+                        <div class="form-input-wrap auth-pass-wrap">
+                            <input type="password" id="signupPassword" placeholder="Enter your password"
+                                autocomplete="new-password" required />
+                            <button type="button" class="auth-eye" data-toggle-password aria-label="Показать пароль">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+                                    stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"
+                                    aria-hidden="true">
+                                    <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z" />
+                                    <circle cx="12" cy="12" r="3" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="signupConfirm">Confirm password</label>
+                        <div class="form-input-wrap auth-pass-wrap">
+                            <input type="password" id="signupConfirm" placeholder="Confirm your password"
+                                autocomplete="new-password" required />
+                            <button type="button" class="auth-eye" data-toggle-password aria-label="Показать пароль">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+                                    stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"
+                                    aria-hidden="true">
+                                    <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z" />
+                                    <circle cx="12" cy="12" r="3" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn--pink auth-submit">
+                        Sign up <span class="btn__arrow">→</span>
+                    </button>
+                </form>
+
+                <p class="auth-switch">
+                    Do have an account?
+                    <a href="login.html">Login <span class="btn__arrow">→</span></a>
+                </p>
+            </div>
+
+        </div>
+
+        <!-- RIGHT: VISUAL (цитата уже внутри signup.png) -->
+        <div class="auth-right">
+            <div class="auth-visual">
+                <img src="images/sign.png" alt="The Queen Beauty — Radiant skin reflects the care you invest in yourself" />
+            </div>
+        </div>
+
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

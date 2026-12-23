@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>All Products — The Queen Beauty</title>
+    <meta name="description" content="Каталог косметики The Queen Beauty: уход за лицом, телом и волосами." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Manrope:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+    <!-- ==================== HEADER ==================== -->
+    <header class="header">
+        <div class="container header__inner">
+
+            <nav class="nav" id="nav">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link">Home</a></li>
+                    <li><a href="catalog.html" class="nav__link is-active">Products</a></li>
+                    <li><a href="about.html" class="nav__link">Our brand</a></li>
+                    <li><a href="contacts.html" class="nav__link">Contact us</a></li>
+                </ul>
+            </nav>
+
+            <a href="index.html" class="logo" aria-label="The Queen Beauty">
+                <svg class="logo__crown" viewBox="0 0 24 24" width="22" height="14" fill="currentColor"
+                    aria-hidden="true">
+                    <path d="M2 7l4.5 4L12 3l5.5 8L22 7l-2 12H4z" />
+                </svg>
+                <span class="logo__name">the<br>queen</span>
+                <span class="logo__sub">Beauty</span>
+            </a>
+
+            <div class="header__actions">
+                <button class="icon-btn" aria-label="Поиск">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round">
+                        <circle cx="11" cy="11" r="7" />
+                        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                    </svg>
+                </button>
+                <a href="cart.html" class="icon-btn" aria-label="Корзина">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+                        <line x1="3" y1="6" x2="21" y2="6" />
+                        <path d="M16 10a4 4 0 0 1-8 0" />
+                    </svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+                <a href="#" class="btn btn--pink btn--sm">Login <span class="btn__arrow">→</span></a>
+                <button class="burger" id="burger" aria-label="Меню">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- ==================== CATALOG HERO ==================== -->
+    <section class="catalog-hero">
+        <div class="container">
+            <div class="catalog-hero__inner">
+                <svg class="catalog-hero__star catalog-hero__star--1" viewBox="0 0 24 24" width="34" height="34"
+                    fill="currentColor" aria-hidden="true">
+                    <path d="M12 2c.4 5 4.9 9.6 10 10-5.1.4-9.6 5-10 10-.4-5-4.9-9.6-10-10 5.1-.4 9.6-5 10-10z" />
+                </svg>
+                <svg class="catalog-hero__star catalog-hero__star--2" viewBox="0 0 24 24" width="22" height="22"
+                    fill="currentColor" aria-hidden="true">
+                    <path d="M12 2c.4 5 4.9 9.6 10 10-5.1.4-9.6 5-10 10-.4-5-4.9-9.6-10-10 5.1-.4 9.6-5 10-10z" />
+                </svg>
+
+                <h1 class="catalog-hero__title">Elevate Your Routine</h1>
+                <p class="catalog-hero__text">
+                    Explore our carefully curated collection of beauty and wellness products
+                    designed to nourish, protect, and enhance. From skincare essentials to
+                    hair care and body care, find everything you need to elevate your
+                    routine and achieve your best look yet.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== BREADCRUMBS ==================== -->
+    <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumbs">
+            <a href="index.html">Home</a>
+            <span>›</span>
+            <a href="catalog.html">Products</a>
+            <span>›</span>
+            <span class="breadcrumbs__current">All Products</span>
+        </nav>
+    </div>
+
+    <!-- ==================== CATALOG ==================== -->
+    <section class="catalog">
+        <div class="container">
+
+            <div class="catalog__head">
+                <h2 class="catalog__title">
+                    All Products
+                    <span class="catalog__count">(+70 Products)</span>
+                </h2>
+                <div class="tabs" role="tablist">
+                    <button class="tab is-active" type="button">Newest</button>
+                    <button class="tab" type="button">Most popular</button>
+                    <button class="tab" type="button">Best Sellers</button>
+                </div>
+            </div>
+
+            <div class="catalog__layout">
+
+                <!-- ==================== FILTERS ==================== -->
+                <aside class="filters">
+                    <div class="filters__head">
+                        <h3>Filter</h3>
+                        <button class="filters__clear" type="button">clear all filters</button>
+                    </div>
+
+                    <div class="filters__applied">
+                        <p class="filters__label">Applied filters</p>
+                        <div class="filters__chips">
+                            <span class="filter-chip">
+                                Cleansers
+                                <button type="button" aria-label="Удалить фильтр">×</button>
+                            </span>
+                            <span class="filter-chip">
+                                Exfoliators
+                                <button type="button" aria-label="Удалить фильтр">×</button>
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="filters__row">
+                        <span>Out of stock items</span>
+                        <label class="switch">
+                            <input type="checkbox" checked />
+                            <span class="switch__slider"></span>
+                        </label>
+                    </div>
+
+                    <div class="filters__group">
+                        <h4 class="filters__group-title">Category</h4>
+                        <ul class="filters__checklist">
+                            <li><label><input type="checkbox" checked /><span>Cleansers</span></label></li>
+                            <li><label><input type="checkbox" checked /><span>Exfoliators</span></label></li>
+                            <li><label><input type="checkbox" /><span>Toners</span></label></li>
+                            <li><label><input type="checkbox" /><span>Retinols</span></label></li>
+                            <li><label><input type="checkbox" /><span>Facial Oil</span></label></li>
+                            <li><label><input type="checkbox" /><span>Sunscreen</span></label></li>
+                            <li><label><input type="checkbox" /><span>Eye Care</span></label></li>
+                        </ul>
+                    </div>
+
+                    <div class="filters__group">
+                        <h4 class="filters__group-title">Price</h4>
+                        <div class="price-range">
+                            <input class="price-range__input" type="range" min="50" max="500" value="140"
+                                aria-label="Диапазон цены" />
+                            <div class="price-range__labels">
+                                <span>$50.00</span>
+                                <span>$500.00</span>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+
+                <!-- ==================== PRODUCTS ==================== -->
+                <div class="catalog__products">
+
+                    <div class="products-grid products-grid--three">
+
+                        <!-- 1 — Bath Pack -->
+                        <article class="product-card">
+                            <a href="product.html" class="product-card__media">
+                                <img src="images/Image-6.png" alt="Bath Pack" />
+                                <span class="chip chip--discount">10%</span>
+                                <span class="chip chip--pink">Body Care</span>
+                            </a>
+                            <div class="product-card__body">
+                                <h3 class="product-card__title">Bath Pack</h3>
+                                <p class="product-card__desc">Shampoo | Bath Salt | Wooden Brush | Body Lotion</p>
+                                <div class="product-card__footer">
+                                    <div class="product-card__buyers">
+                                        <span class="avatars">
+                                            <img src="images/avatar-leslie.png" alt="" />
+                                            <img src="images/avatar-marvin.png" alt="" />
+                                            <img src="images/avatar-theressa.png" alt="" />
+                                        </span>
+                                        <span>+700 buyers</span>
+                                    </div>
+                                    <div class="product-card__price product-card__price--discount">
+                                        <s>$580</s>
+                                        <strong>$520</strong>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- 2 — Glow Beyond Limits -->
+                        <article class="product-card">
+                            <a href="product.html" class="product-card__media">
+                                <img src="images/Image-12.png" alt="Glow Beyond Limits" />
+                                <span class="chip chip--discount">10%</span>
+                                <span class="chip chip--pink">Hair Care</span>
+                            </a>
+                            <div class="product-card__body">
+                                <h3 class="product-card__title">Glow Beyond Limits</h3>
+                                <p class="product-card__desc">Transform your skincare routine with our innovative
+                                    solutions.</p>
+                                <div class="product-card__footer">
+                                    <div class="product-card__buyers">
+                                        <span class="avatars">
+                                            <img src="images/avatar-leslie.png" alt="" />
+                                            <img src="images/avatar-marvin.png" alt="" />
+                                            <img src="images/avatar-theressa.png" alt="" />
+                                        </span>
+                                        <span>+700 buyers</span>
+                                    </div>
+                                    <div class="product-card__price product-card__price--discount">
+                                        <s>$125</s>
+                                        <strong>$105</strong>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- 3 — Bath Pack (alt) -->
+                        <article class="product-card">
+                            <a href="product.html" class="product-card__media">
+                                <img src="images/Image-1.png" alt="Bath Pack" />
+                                <span class="chip chip--discount">10%</span>
+                                <span class="chip chip--pink">Body Care</span>
+                            </a>
+                            <div class="product-card__body">
+                                <h3 class="product-card__title">Bath Pack</h3>
+                                <p class="product-card__desc">Shampoo | Bath Salt | Wooden Brush | Body Lotion</p>
+                                <div class="product-card__footer">
+                                    <div class="product-card__buyers">
+                                        <span class="avatars">
+                                            <img src="images/avatar-leslie.png" alt="" />
+                                            <img src="images/avatar-marvin.png" alt="" />
+                                            <img src="images/avatar-theressa.png" alt="" />
+                                        </span>
+                                        <span>+700 buyers</span>
+                                    </div>
+                                    <div class="product-card__price product-card__price--discount">
+                                        <s>$580</s>
+                                        <strong>$520</strong>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- 4 — Glow Beyond Limits (alt) -->
+                        <article class="product-card">
+                            <a href="product.html" class="product-card__media">
+                                <img src="images/Image-7.png" alt="Glow Beyond Limits" />
+                                <span class="chip chip--pink">Hair Care</span>
+                            </a>
+                            <div class="product-card__body">
+                                <h3 class="product-card__title">Glow Beyond Limits</h3>
+                                <p class="product-card__desc">Transform your skincare routine with our innovative
+                                    solutions.</p>
+                                <div class="product-card__footer">
+                                    <div class="product-card__buyers">
+                                        <span class="avatars">
+                                            <img src="images/avatar-leslie.png" alt="" />
+                                            <img src="images/avatar-marvin.png" alt="" />
+                                            <img src="images/avatar-theressa.png" alt="" />
+                                        </span>
+                                        <span>+700 buyers</span>
+                                    </div>
+                                    <div class="product-card__price">
+                                        <strong>$125</strong>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- 5 — Bath Pack -->
+                        <article class="product-card">
+                            <a href="product.html" class="product-card__media">
+                                <img src="images/Image-6.png" alt="Bath Pack" />
+                                <span class="chip chip--pink">Body Care</span>
+                            </a>
+                            <div class="product-card__body">
+                                <h3 class="product-card__title">Bath Pack</h3>
+                                <p class="product-card__desc">Shampoo | Bath Salt | Wooden Brush | Body Lotion</p>
+                                <div class="product-card__footer">
+                                    <div class="product-card__buyers">
+                                        <span class="avatars">
+                                            <img src="images/avatar-leslie.png" alt="" />
+                                            <img src="images/avatar-marvin.png" alt="" />
+                                            <img src="images/avatar-theressa.png" alt="" />
+                                        </span>
+                                        <span>+700 buyers</span>
+                                    </div>
+                                    <div class="product-card__price">
+                                        <strong>$520</strong>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- 6 — Glow Beyond Limits -->
+                        <article class="product-card">
+                            <a href="product.html" class="product-card__media">
+                                <img src="images/Image-12.png" alt="Glow Beyond Limits" />
+                                <span class="chip chip--pink">Hair Care</span>
+                            </a>
+                            <div class="product-card__body">
+                                <h3 class="product-card__title">Glow Beyond Limits</h3>
+                                <p class="product-card__desc">Transform your skincare routine with our innovative
+                                    solutions.</p>
+                                <div class="product-card__footer">
+                                    <div class="product-card__buyers">
+                                        <span class="avatars">
+                                            <img src="images/avatar-leslie.png" alt="" />
+                                            <img src="images/avatar-marvin.png" alt="" />
+                                            <img src="images/avatar-theressa.png" alt="" />
+                                        </span>
+                                        <span>+700 buyers</span>
+                                    </div>
+                                    <div class="product-card__price">
+                                        <strong>$125</strong>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- 7 — Bath Pack (alt) -->
+                        <article class="product-card">
+                            <a href="product.html" class="product-card__media">
+                                <img src="images/Image-1.png" alt="Bath Pack" />
+                                <span class="chip chip--pink">Body Care</span>
+                            </a>
+                            <div class="product-card__body">
+                                <h3 class="product-card__title">Bath Pack</h3>
+                                <p class="product-card__desc">Shampoo | Bath Salt | Wooden Brush | Body Lotion</p>
+                                <div class="product-card__footer">
+                                    <div class="product-card__buyers">
+                                        <span class="avatars">
+                                            <img src="images/avatar-leslie.png" alt="" />
+                                            <img src="images/avatar-marvin.png" alt="" />
+                                            <img src="images/avatar-theressa.png" alt="" />
+                                        </span>
+                                        <span>+700 buyers</span>
+                                    </div>
+                                    <div class="product-card__price">
+                                        <strong>$520</strong>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- 8 — Glow Beyond Limits (alt) -->
+                        <article class="product-card">
+                            <a href="product.html" class="product-card__media">
+                                <img src="images/Image-7.png" alt="Glow Beyond Limits" />
+                                <span class="chip chip--discount">10%</span>
+                                <span class="chip chip--pink">Hair Care</span>
+                            </a>
+                            <div class="product-card__body">
+                                <h3 class="product-card__title">Glow Beyond Limits</h3>
+                                <p class="product-card__desc">Transform your skincare routine with our innovative
+                                    solutions.</p>
+                                <div class="product-card__footer">
+                                    <div class="product-card__buyers">
+                                        <span class="avatars">
+                                            <img src="images/avatar-leslie.png" alt="" />
+                                            <img src="images/avatar-marvin.png" alt="" />
+                                            <img src="images/avatar-theressa.png" alt="" />
+                                        </span>
+                                        <span>+700 buyers</span>
+                                    </div>
+                                    <div class="product-card__price product-card__price--discount">
+                                        <s>$125</s>
+                                        <strong>$105</strong>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- 9 — Bath Pack -->
+                        <article class="product-card">
+                            <a href="product.html" class="product-card__media">
+                                <img src="images/Image-6.png" alt="Bath Pack" />
+                                <span class="chip chip--discount">10%</span>
+                                <span class="chip chip--pink">Body Care</span>
+                            </a>
+                            <div class="product-card__body">
+                                <h3 class="product-card__title">Bath Pack</h3>
+                                <p class="product-card__desc">Shampoo | Bath Salt | Wooden Brush | Body Lotion</p>
+                                <div class="product-card__footer">
+                                    <div class="product-card__buyers">
+                                        <span class="avatars">
+                                            <img src="images/avatar-leslie.png" alt="" />
+                                            <img src="images/avatar-marvin.png" alt="" />
+                                            <img src="images/avatar-theressa.png" alt="" />
+                                        </span>
+                                        <span>+700 buyers</span>
+                                    </div>
+                                    <div class="product-card__price product-card__price--discount">
+                                        <s>$580</s>
+                                        <strong>$520</strong>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- 10 — Glow Beyond Limits -->
+                        <article class="product-card">
+                            <a href="product.html" class="product-card__media">
+                                <img src="images/Image-12.png" alt="Glow Beyond Limits" />
+                                <span class="chip chip--pink">Hair Care</span>
+                            </a>
+                            <div class="product-card__body">
+                                <h3 class="product-card__title">Glow Beyond Limits</h3>
+                                <p class="product-card__desc">Transform your skincare routine with our innovative
+                                    solutions.</p>
+                                <div class="product-card__footer">
+                                    <div class="product-card__buyers">
+                                        <span class="avatars">
+                                            <img src="images/avatar-leslie.png" alt="" />
+                                            <img src="images/avatar-marvin.png" alt="" />
+                                            <img src="images/avatar-theressa.png" alt="" />
+                                        </span>
+                                        <span>+700 buyers</span>
+                                    </div>
+                                    <div class="product-card__price">
+                                        <strong>$125</strong>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- 11 — Bath Pack (alt) -->
+                        <article class="product-card">
+                            <a href="product.html" class="product-card__media">
+                                <img src="images/Image-1.png" alt="Bath Pack" />
+                                <span class="chip chip--pink">Body Care</span>
+                            </a>
+                            <div class="product-card__body">
+                                <h3 class="product-card__title">Bath Pack</h3>
+                                <p class="product-card__desc">Shampoo | Bath Salt | Wooden Brush | Body Lotion</p>
+                                <div class="product-card__footer">
+                                    <div class="product-card__buyers">
+                                        <span class="avatars">
+                                            <img src="images/avatar-leslie.png" alt="" />
+                                            <img src="images/avatar-marvin.png" alt="" />
+                                            <img src="images/avatar-theressa.png" alt="" />
+                                        </span>
+                                        <span>+700 buyers</span>
+                                    </div>
+                                    <div class="product-card__price">
+                                        <strong>$520</strong>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- 12 — Glow Beyond Limits (alt) -->
+                        <article class="product-card">
+                            <a href="product.html" class="product-card__media">
+                                <img src="images/Image-7.png" alt="Glow Beyond Limits" />
+                                <span class="chip chip--pink">Hair Care</span>
+                            </a>
+                            <div class="product-card__body">
+                                <h3 class="product-card__title">Glow Beyond Limits</h3>
+                                <p class="product-card__desc">Transform your skincare routine with our innovative
+                                    solutions.</p>
+                                <div class="product-card__footer">
+                                    <div class="product-card__buyers">
+                                        <span class="avatars">
+                                            <img src="images/avatar-leslie.png" alt="" />
+                                            <img src="images/avatar-marvin.png" alt="" />
+                                            <img src="images/avatar-theressa.png" alt="" />
+                                        </span>
+                                        <span>+700 buyers</span>
+                                    </div>
+                                    <div class="product-card__price">
+                                        <strong>$125</strong>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                    </div>
+
+                    <!-- ==================== PAGINATION ==================== -->
+                    <nav class="pagination" aria-label="Pagination">
+                        <button class="pagination__btn" type="button" aria-label="First page">«</button>
+                        <button class="pagination__btn" type="button" aria-label="Previous page">‹</button>
+                        <button class="pagination__btn pagination__btn--num is-active" type="button">1</button>
+                        <button class="pagination__btn pagination__btn--num" type="button">2</button>
+                        <button class="pagination__btn pagination__btn--num" type="button">3</button>
+                        <span class="pagination__dots">...</span>
+                        <button class="pagination__btn pagination__btn--num" type="button">10</button>
+                        <button class="pagination__btn" type="button" aria-label="Next page">›</button>
+                        <button class="pagination__btn" type="button" aria-label="Last page">»</button>
+                    </nav>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="footer__tab">
+            <svg class="logo__crown" viewBox="0 0 24 24" width="22" height="14" fill="currentColor" aria-hidden="true">
+                <path d="M2 7l4.5 4L12 3l5.5 8L22 7l-2 12H4z" />
+            </svg>
+            <span class="logo__name">the<br>queen</span>
+            <span class="logo__sub">Beauty</span>
+        </div>
+
+        <div class="container footer__inner">
+            <div class="footer__social">
+                <p class="footer__follow">Follow us on social media to get the latest updates and special offers.</p>
+                <ul class="socials socials--light">
+                    <li><a href="#" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+                                stroke-width="1.6">
+                                <rect x="3" y="3" width="18" height="18" rx="5" />
+                                <circle cx="12" cy="12" r="4" />
+                                <circle cx="17.5" cy="6.5" r="1" />
+                            </svg>
+                        </a></li>
+                    <li><a href="#" aria-label="WhatsApp">
+                            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                                <path
+                                    d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.8 4.9-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20zm4.5-5.9c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.7-.7.9-.3.2-.5.1a6.5 6.5 0 0 1-1.9-1.2 7.2 7.2 0 0 1-1.3-1.7c-.1-.2 0-.4.1-.5l.4-.4.2-.4-.1-.4-.8-1.9c-.2-.5-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.2 5 5 0 0 0 1.1 2.7 11.4 11.4 0 0 0 4.4 3.9c.6.2 1.1.4 1.5.5a3.5 3.5 0 0 0 1.6.1 2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.2-.3-.2-.5-.3z" />
+                            </svg>
+                        </a></li>
+                    <li><a href="#" aria-label="Telegram">
+                            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                                <path
+                                    d="M21.9 4.3 18.8 19c-.2 1-.9 1.3-1.9.8l-5.2-3.9-2.5 2.4c-.3.3-.5.5-1.1.5l.4-5.5L18 5.1c.4-.4-.1-.6-.7-.2L6.4 12.2l-5.3-1.7c-1.2-.4-1.2-1.2.2-1.8L20.6 2.5c1-.4 1.8.2 1.3 1.8z" />
+                            </svg>
+                        </a></li>
+                </ul>
+            </div>
+
+            <div class="footer__cols">
+                <div class="footer__col">
+                    <h4 class="footer__title">Explore</h4>
+                    <ul class="footer__list">
+                        <li><a href="catalog.html">Products</a></li>
+                        <li><a href="contacts.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h4 class="footer__title">Customer Support</h4>
+                    <ul class="footer__list">
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Shipping &amp; Returns</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h4 class="footer__title">Contact Information</h4>
+                    <ul class="footer__list">
+                        <li><a href="mailto:support@yourbrand.com">support@[yourbrand].com</a></li>
+                        <li><a href="tel:+18001234567">Phone: +1 (800) 123-4567</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="footer-bottom">
+        <p>© 2024 The Queen Beauty. All rights reserved.</p>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
